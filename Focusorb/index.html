@@ -6,18 +6,20 @@
     <title>FocusOrb</title>
   </head>
   <body>
+    <!-- header -->
     <header>
       <strong>logo</strong>
-      <nav>
-        <a href="#">Features</a>
-        <a href="#">Pricing</a>
-        <a href="#">Sign in</a>
+      <nav aria-label="main">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#waitlist">Join the beta</a>
       </nav>
     </header>
 
     <main>
-      <div>
-        <h1>Deep work timer for builder</h1>
+      <!--Hero section  -->
+      <section id="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Deep work timer for builder</h1>
         <p>
           A calm menu bar focus companion with tasks, notes, clipboard capture,
           and clear session insights. Local-first and designed for real work
@@ -31,45 +33,144 @@
           Start a session with one tap, switch naturally between focus and break
           states, and review how your day actually flowed.
         </p>
-        <a href="#">Start for free</a>
-      </div>
+        <a href="#waitlist">Start for free</a>
+      </section>
 
-      <div>
-        <ul>
-          <li>
-            <strong>focus session timer</strong>
-            <p>
-              Start and manage focus sessions from a floating orb or the menu
-              bar
-            </p>
-          </li>
-          <li>
-            <strong>shared team dashboard</strong>
-            <p>Export beautiful review cards and note cards to save or share</p>
-          </li>
-          <li>
-            <strong>weekly progress report</strong>
-            <p>
-              Start and manage focus sessions from a floating orb or the menu
-              bar
-            </p>
-          </li>
-        </ul>
-      </div>
+      <!-- Features section -->
 
-      <div>
-        <h2>Join the beta</h2>
+      <section id="features" aria-labelledby="features-title">
+        <h2 id="features-title">What FocusOrb does</h2>
+        <article>
+          <h3>focus session timer</h3>
+          <p>Block distractions and commit to one task at a time.</p>
+        </article>
+        <article>
+          <h3>Shared team dashboard</h3>
+          <p>See everyone's focus score in one place, no meeting needed.</p>
+        </article>
+        <article>
+          <h3>Weekly progress report</h3>
+          <p>Auto-generated every Friday, ready to share with stakeholders.</p>
+        </article>
+      </section>
+
+      <!-- testimonials -->
+      <section id="testimonials" aria-labelledby="testimonials-title">
+        <h2 id="testimonials-title">What early users say</h2>
+        <figure>
+          <blockquote>
+            Our weekly standups shrank from 45 minutes to 10 once everyone had a
+            shared focus log.
+          </blockquote>
+          <figcaption>Zara, climate marketplace founder</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            Investors stopped asking for status decks mid-sprint. The weekly
+            report handled it..
+          </blockquote>
+          <figcaption>Noah, AI ops lead</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            Three months in, meeting debt is down 40%. That is the only metric
+            the board cares about.
+          </blockquote>
+          <figcaption>Mei, Head of Ops</figcaption>
+        </figure>
+      </section>
+
+      <!-- pricing -->
+      <section id="pricing" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Simple pricing</h2>
+        <dl>
+          <dt>Explorer</dt>
+          <dd>Free forever. Up to 3 team members. Focus session timer.</dd>
+          <dt>Collective</dt>
+          <dd>
+            $12 per seat per month. Unlimited members. Shared dashboard and
+            weekly reports.
+          </dd>
+        </dl>
+      </section>
+
+      <!-- Beta section -->
+      <section id="waitlist" aria-labelledby="waitlist-title">
+        <h2 id="waitlist-title">Join the beta</h2>
         <p>
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto
           perspiciatis enim odio fuga in aliquam numquam? <br />
           Sed consectetur esse repellat quae quaerat cumque, odio ipsum nemo
           facilis commodi, autem, doloremque nam!
         </p>
-        <a href="#">Join the waitlist</a>
-      </div>
+
+        <form action="">
+          <fieldset>
+            <legend>Your details</legend>
+
+            <label for="name">Full name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+            />
+
+            <label for="name">Work email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="role">Your role</label>
+            <select name="role" id="role" required>
+              <option value="">Select a role</option>
+              <option value="founder">Founder</option>
+              <option value="operator">Operator</option>
+              <option value="engineer">Engineer</option>
+              <option value="designer">Designer</option>
+            </select>
+
+            <label for="team-details">Tell us about your team (Optional)</label>
+            <textarea
+              name="team-details"
+              id="team-details"
+              rows="3"
+              placeholder="Tell us about your team"
+            ></textarea>
+
+            <p id="acknowledgment-explanation">
+              Beta participants commit to weekly check-ins and honest feedback
+              during the three-month pilot.
+            </p>
+            <label for="acknowledgment"
+              >I understand the beta obligations</label
+            >
+            <input
+              type="checkbox"
+              name="acknowledgment"
+              id="acknowledgment"
+              aria-describedby="acknowledgment-explanation"
+              required
+            />
+          </fieldset>
+          <button type="submit">Reserve beta seat</button>
+        </form>
+      </section>
     </main>
 
+    <!-- footer -->
     <footer>
+      <nav aria-label="footer">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </nav>
       <p><small>&copy; 2026 FocusOrb</small></p>
     </footer>
   </body>
