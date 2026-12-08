@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusOrb</title>
+    <link rel="stylesheet" href="style/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <strong class="brand">FocusOrb</strong>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#waitlist">Join the beta</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Block the noise. Ship more.</h1>
+        <p>
+          FocusOrb helps small teams replace scattered pings with structured focus sessions.
+          Set a daily goal, log your deep work blocks, and share
+          <span>a weekly report your whole team actually reads</span>.
+        </p>
+        <a class="cta" href="#waitlist">Start for free</a>
+      </section>
+
+      <section id="features" class="features" aria-labelledby="features-title">
+        <h2 id="features-title">What FocusOrb does</h2>
+        <article class="feature-card">
+          <h3>Focus session timer</h3>
+          <p>Block distractions and commit to one task at a time.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Shared team dashboard</h3>
+          <p>See everyone's focus score in one place, no meeting needed.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Weekly progress report</h3>
+          <p>Auto-generated every Friday, ready to share with stakeholders.</p>
+        </article>
+      </section>
+
+      <section class="testimonials" aria-labelledby="voices-title">
+        <h2 id="voices-title">What early users say</h2>
+        <figure class="testimonial">
+          <blockquote>
+            <p>Our weekly standups shrank from 45 minutes to 10 once everyone had a shared focus log.</p>
+          </blockquote>
+          <figcaption>Zara, climate marketplace founder</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>
+            <p>Investors stopped asking for status decks mid-sprint. The weekly report handled it.</p>
+          </blockquote>
+          <figcaption>Noah, AI ops lead</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>
+            <p>Three months in, meeting debt is down 40%. That is the only metric the board cares about.</p>
+          </blockquote>
+          <figcaption>Mei, Head of Ops</figcaption>
+        </figure>
+      </section>
+
+      <section id="pricing" class="pricing" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Simple pricing</h2>
+        <dl class="pricing-list">
+          <dt>Explorer</dt>
+          <dd>Free forever. Up to 3 team members. Focus session timer.</dd>
+          <dt>Collective</dt>
+          <dd>$12 per seat per month. Unlimited members. Shared dashboard and weekly reports.</dd>
+        </dl>
+      </section>
+
+      <section id="waitlist" class="waitlist" aria-labelledby="waitlist-title">
+        <h2 id="waitlist-title">Join the beta</h2>
+        <p>We are opening early access to 200 teams next week. Reserve your spot before outreach starts.</p>
+        <form class="waitlist-form">
+          <fieldset>
+            <legend>Your details</legend>
+            <p>
+              <label for="fullname">Full name</label>
+              <input id="fullname" name="fullname" type="text" autocomplete="name" required />
+            </p>
+            <p>
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </p>
+            <p>
+              <label for="role">Your role</label>
+              <select id="role" name="role" required>
+                <option value="">Select a role</option>
+                <option value="founder">Founder</option>
+                <option value="operator">Operator</option>
+                <option value="engineer">Engineer</option>
+                <option value="designer">Designer</option>
+              </select>
+            </p>
+            <p>
+              <label for="team">Tell us about your team (optional)</label>
+              <textarea id="team" name="team" rows="3"></textarea>
+            </p>
+            <p id="beta-info">Beta participants commit to weekly check-ins and honest feedback during the three-month pilot.</p>
+            <p>
+              <label class="consent">
+                <input type="checkbox" name="beta_ack" aria-describedby="beta-info" required />
+                I understand the beta obligations.
+              </label>
+            </p>
+          </fieldset>
+          <button class="cta" type="submit">Reserve beta seat</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <p class="copyright"><small>&copy; 2026 FocusOrb</small></p>
+    </footer>
+  </body>
+</html>
